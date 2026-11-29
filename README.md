@@ -33,8 +33,8 @@ This project is part of an independent study under the guidance of Dr. Vinoo All
 │   ├── ...
 │   └── sample_014.json          # One file per participant (anonymized)
 │
-├── anonymization_mapping.csv    # Maps original participant IDs to anonymized names
-├── anonymize_responses.ipynb    # Script to rename and anonymize JSON responses
+├── anonymization_mapping.csv    # Maps original filenames/IDs to anonymized sample IDs (gitignored)
+├── anonymize_responses.ipynb    # Rename response files and scrub participant_id fields in JSON
 │
 ├── experiment_web/              # Static site files for running the experiment
 │   ├── index.html               # Web interface for rating raga pairs
